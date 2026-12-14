@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>时间观察所 · 周度显影简报归档</title>
+<style>
+  :root {
+    --bg: #0c1017; --bg-card: #161d2b; --bg-hover: #1d2638;
+    --border: rgba(226, 217, 198, 0.12); --border-strong: rgba(226, 217, 198, 0.24);
+    --text: #ece7dc; --text-muted: #9aa4b6; --amber: #d8a657;
+    --teal: #52c7b8; --teal-soft: rgba(82, 199, 184, 0.14);
+    --indigo: #8a9cf0; --indigo-soft: rgba(138, 156, 240, 0.14);
+    --serif: "Songti SC", "Noto Serif SC", "Source Han Serif SC", Georgia, serif;
+    --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: radial-gradient(circle at 18% 0%, #151e2e 0%, var(--bg) 48%); color: var(--text); font-family: var(--sans); line-height: 1.65; min-height: 100vh; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 44px 24px 80px; }
+  .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-family: var(--mono); font-size: 12px; color: var(--text-muted); margin-bottom: 16px; }
+  .back { color: var(--amber); text-decoration: none; border: 1px solid var(--border-strong); padding: 4px 12px; border-radius: 999px; font-family: var(--sans); font-size: 12px; }
+  h1 { font-family: var(--serif); font-size: 32px; margin: 0 0 8px; }
+  .sub { color: var(--text-muted); font-size: 14px; margin: 0 0 32px; }
+  .grid { display: flex; flex-direction: column; gap: 14px; }
+  .issue-card { display: block; text-decoration: none; color: inherit; background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; transition: all .16s ease; }
+  .issue-card:hover { background: var(--bg-hover); border-color: var(--amber); transform: translateY(-1px); }
+  .issue-meta { display: flex; justify-content: space-between; align-items: center; font-family: var(--mono); font-size: 12px; color: var(--text-muted); margin-bottom: 8px; }
+  .pill { padding: 2px 8px; border-radius: 999px; font-family: var(--sans); font-size: 11px; }
+  .pill-high { background: var(--teal-soft); color: var(--teal); }
+  .pill-mid { background: var(--indigo-soft); color: var(--indigo); }
+  .issue-card h3 { font-family: var(--serif); font-size: 19px; margin: 0 0 6px; color: #f6f1e6; }
+  .issue-card p { margin: 0; font-size: 13.5px; color: var(--text-muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <span>TIME OBSERVATORY · ARCHIVE</span>
+    <a class="back" href="index.html">← 返回最新一期</a>
+  </div>
+  <h1>时间观察所 · 周度显影归档</h1>
+  <p class="sub">每一期均保留完整跨领域结构体显影、可交互语义蛛网与附带证伪窗口的推演记录。</p>
+  <div class="grid">
+    <a class="issue-card" href="archive/2026-12-13.html">
+      <div class="issue-meta">
+        <span>2026-12-06 — 2026-12-13</span>
+        <span class="pill pill-high">最新一期</span>
+      </div>
+      <h3>水下显影：当机器成为最大用户、算力被迫改道，旧度量尺同时失灵</h3>
+      <p>本周 242 条原始观测已归档备查。这里只保留经跨领域对照后真正浮出水面的 3 个隐藏结构体、一张可探索的语义蛛网、过去一周「突然沉寂」与「水下暗涌」的洋流对照，以及未来 1–3 个月的可验证推演。</p>
+    </a>
+  </div>
+</div>
+</body>
+</html>
